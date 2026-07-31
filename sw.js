@@ -1,5 +1,5 @@
-const CACHE = "kosmetik-baku-v5";
-const ASSETS = ["/", "/styles.css", "/app.js", "/product-images.js", "/manifest.webmanifest", "/assets/icon.svg", "/assets/hero-beauty.png"];
+const CACHE = "beauty-shop-v5";
+const ASSETS = ["/", "/styles.css", "/app.js", "/product-images.js", "/manifest.webmanifest", "/assets/icon.svg", "/assets/products/02-rhode-glazing-milk.jpg", "/assets/products/42-glow-recipe-dew-drops.jpg", "/assets/products/18-dior-lip-glow-oil.jpg"];
 
 self.addEventListener("install", event => {
   self.skipWaiting();

@@ -3,37 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#6f263d">
-  <title>Beauty Shop Platform — Premium kosmetika, 18 ay faizsiz kredit</title>
-  <meta name="description" content="Beauty Shop Platform demo saytı: viral kosmetika məhsulları, dəri testi, hazır rutin setləri və rahat aylıq ödəniş imkanı.">
+  <meta name="theme-color" content="#d8145a">
+  <title>Beauty Shop Platform — Kosmetika və daxili kredit</title>
+  <meta name="description" content="Beauty Shop Platform: seçilmiş kosmetika məhsulları, rahat sifariş və daxili kredit imkanları.">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=beauty15">
 </head>
 <body>
-  <div class="demo-ribbon">
-    <span>Demo satış sistemi</span>
-    <p>Instagram müştərisini məhsul, rutin, set və sifariş qərarına aparan premium beauty vitrin</p>
+  <div class="brand-ribbon">
+    <span>Ferrum Kapital kampaniyası</span>
+    <p>Məhsullarını indi seç, ilk ödənişə 2 ay sonra başla. Kampaniya 14 iyul 2026 tarixinədək keçərlidir.</p>
   </div>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Beauty Shop Platform ana səhifə">
-      <span class="brand-mark">KB</span>
-      <span>
-        <strong>Beauty Shop Platform</strong>
-        <small>BEAUTY STORE</small>
-      </span>
+      <span class="brand-mark">B</span><span><strong>BEAUTY SHOP</strong><small>PLATFORM</small></span>
     </a>
     <nav class="desktop-nav" aria-label="Əsas menyu">
-      <a href="#credit">Aylıq ödəniş</a>
+      <a href="#credit">Daxili kredit</a>
       <a href="#sets">Hazır setlər</a>
       <a href="#quiz">Dəri testi</a>
+      <a href="#build-set">Set yarat</a>
       <a href="#shop">Məhsullar</a>
-      <a href="#location">Mağaza</a>
+      <a href="#location">Əlaqə</a>
     </nav>
     <div class="header-actions">
+      <div class="header-socials" aria-label="Əlaqə vasitələri">
+        <a href="tel:+994702250125" aria-label="Telefon: +994 70 225 01 25"><span>☎</span></a>
+        <a href="https://wa.me/994702250125" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp: +994 70 225 01 25"><span>WA</span></a>
+      </div>
       <button class="icon-button search-toggle" aria-label="Axtarış">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
       </button>
@@ -46,14 +44,47 @@
   </header>
 
   <main id="top">
+    <section class="story-rail" id="stories" aria-label="Instagram story setləri">
+      <button class="story-bubble" data-story-target="glow">
+        <span><img src="assets/products/42-glow-recipe-dew-drops.jpg" alt=""></span>
+        <b>Glass Skin Rutini</b>
+      </button>
+      <button class="story-bubble" data-story-target="lip">
+        <span><img src="assets/products/18-dior-lip-glow-oil.jpg" alt=""></span>
+        <b>Glass Lip Kombosu</b>
+      </button>
+      <button class="story-bubble" data-story-target="barrier">
+        <span><img src="assets/products/34-lrp-cicaplast.jpg" alt=""></span>
+        <b>Bariyer SOS</b>
+      </button>
+      <button class="story-bubble" data-story-target="date">
+        <span><img src="assets/products/22-kayali-vanilla-28.jpg" alt=""></span>
+        <b>Date Night Glow</b>
+      </button>
+      <button class="story-bubble" data-story-target="hair">
+        <span><img src="assets/products/44-gisou-hair-oil.jpg" alt=""></span>
+        <b>Shiny Hair</b>
+      </button>
+    </section>
+
+    <section class="credit-entry-3d" aria-label="Məhsullarını gözləmədən əldə et kampaniyası">
+      <div class="credit-entry-copy">
+        <span>FERRUM KAPİTAL · XÜSUSİ KAMPANİYA</span>
+        <strong>Məhsullarını əldə etmək üçün <em>gözləmə</em></strong>
+        <p>Bəyəndiyin məhsulları indi seç və əldə et. 3 və ya 6 aylıq daxili kreditdə ilk ödənişə 2 ay sonra başla.</p>
+      </div>
+      <div class="credit-entry-object" aria-hidden="true"><i>2</i><b>AY</b><small>SONRA ÖDƏ</small></div>
+      <a class="credit-entry-button" href="#shop">Məhsulları seç <span>→</span></a>
+    </section>
+
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">INSTAGRAMDAN GƏLƏN MÜŞTƏRİ ÜÇÜN</span>
-        <h1>Gözəllik rutinini <em>bu gün daha ağıllı seç.</em></h1>
-        <p>Viral skincare, makiyaj, ətir və saç baxımı məhsullarını setlər, rutin testi və rahat aylıq ödəniş seçimi ilə kəşf et.</p>
+        <span class="eyebrow">BAKIDA SEÇİLMİŞ BEAUTY RUTİNLƏRİ</span>
+        <h1>Güzgüdə görmək istədiyin parıltıdan başla.</h1>
+        <p>Dəriyə qulluq, makiyaj, ətir və saç baxımı məhsullarını hazır rutinlərə baxaraq seç. Bəyəndiyini səbətə əlavə et və ya 3–6 aylıq daxili kredit üçün geri zəng sifariş et.</p>
         <div class="hero-actions">
           <a class="primary-button" href="#shop">Məhsullara bax <span>→</span></a>
-          <a class="text-button" href="#sets">Setləri kəşf et</a>
+          <a class="text-button" href="#sets">Rutin setlərinə bax</a>
         </div>
         <div class="hero-trust">
           <span>✓ Fiziki mağaza</span>
@@ -62,57 +93,89 @@
         </div>
       </div>
       <div class="hero-visual">
-        <img src="assets/hero-beauty.png" alt="Premium kosmetika məhsulları">
+        <div class="macro-visual" aria-label="Serum teksturası və parıltılı qablaşdırma kollajı">
+          <img class="macro-main" src="assets/products/02-rhode-glazing-milk.jpg" alt="Serum teksturası və parıltılı qablaşdırma">
+          <img class="macro-chip chip-one" src="assets/products/42-glow-recipe-dew-drops.jpg" alt="">
+          <img class="macro-chip chip-two" src="assets/products/18-dior-lip-glow-oil.jpg" alt="">
+          <span class="serum-drop drop-one"></span>
+          <span class="serum-drop drop-two"></span>
+          <span class="silk-sheen"></span>
+        </div>
         <div class="floating-card">
-          <span>BU HƏFTƏ</span>
-          <strong>Rutin testi + hazır setlər</strong>
-          <small>Instagram izləyiciləri üçün premium seçim axını</small>
+          <span>BU HƏFTƏ INSTAGRAMDA</span>
+          <strong>500+ paylaşım · 3 viral rutin</strong>
+          <small>Alıcıların ən çox saxladığı rutinlər</small>
         </div>
       </div>
     </section>
 
     <section class="service-strip" aria-label="Üstünlüklər">
-      <div><span>01</span><p><strong>Hazır rutinlər</strong><small>Dəri, saç və makiyaj setləri</small></p></div>
-      <div><span>02</span><p><strong>Aylıq ödəniş görünür</strong><small>50–5000 ₼ arası alış</small></p></div>
-      <div><span>03</span><p><strong>Dəriyə uyğun seçim</strong><small>Pulsuz konsultasiya axını</small></p></div>
-      <div><span>04</span><p><strong>WhatsApp sifariş</strong><small>Bir kliklə hazır mesaj</small></p></div>
+      <div><span>01</span><p><strong>Hazır rutinlər</strong><small>Dəri, saç və makiyaj üçün</small></p></div>
+      <div><span>02</span><p><strong>Daxili kredit</strong><small>3 və ya 6 aylıq müddət</small></p></div>
+      <div><span>03</span><p><strong>Dəriyə uyğun seçim</strong><small>Qısa test və canlı məsləhət</small></p></div>
+      <div><span>04</span><p><strong>WhatsApp sifariş</strong><small>Suallı alışlar üçün rahat yol</small></p></div>
     </section>
 
     <section class="campaign-push">
       <div>
-        <span class="eyebrow">SMART BEAUTY SETLƏRİ</span>
-        <h2>Müştəri məhsulları tək-tək axtarmır — hazır nəticəni, uyğun kombini və aylıq rahat ödənişi görür.</h2>
+        <span class="eyebrow">RUTİNİ HAZIR GÖR</span>
+        <h2>Tək məhsul axtarmağa vaxt itirmə. Nəticəyə görə yığılmış komboları seç.</h2>
       </div>
       <a class="primary-button" href="#sets">Hazır setləri gör <span>→</span></a>
     </section>
 
+    <section class="social-proof" aria-label="Sosial sübut və müştəri rəyləri">
+      <div class="ugc-copy">
+        <span class="eyebrow">REAL DƏRİ · REAL SEÇİMLƏR</span>
+        <h2>Şəkildə gördüyün tekstura, səbətdə seçdiyin rutinlə birləşir.</h2>
+        <p>Serum parıltısı, dodaq glossu və bariyer bərpası kimi seçimlər real istifadə hissinə yaxın göstərilir.</p>
+      </div>
+      <div class="ugc-grid">
+        <article class="ugc-card large">
+          <img src="assets/products/42-glow-recipe-dew-drops.jpg" alt="Glass skin rutini">
+          <span>@aydan.glow</span>
+          <p>“Dew Drops + SPF kombosu makiyajsız da parlaq görünür.”</p>
+        </article>
+        <article class="ugc-card">
+          <img src="assets/products/18-dior-lip-glow-oil.jpg" alt="Dodaq parıltısı">
+          <span>@leyla.beauty</span>
+          <p>Glass lip effekti üçün ən çox saxladığım combo.</p>
+        </article>
+        <article class="ugc-card">
+          <img src="assets/products/34-lrp-cicaplast.jpg" alt="Bariyer bərpası">
+          <span>@nara.skin</span>
+          <p>Qızartı günlərində səbətimə ilk əlavə etdiyim məhsul.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="credit-showcase" id="credit">
       <div class="credit-copy">
-        <span class="credit-kicker">RAHAT ÖDƏNİŞ</span>
-        <h2>Böyük alışlarda <em>aylıq məbləği əvvəlcədən gör.</em></h2>
-        <p class="credit-lead">Müştəri seti və ya səbəti seçir, 18 aylıq ödənişini görür, sonra istəsə müraciət formasına keçir. Final təsdiq və şərtlər kredit tərəfdaşına əsasən rəsmiləşir.</p>
+        <span class="credit-kicker">FERRUM KAPİTAL · XÜSUSİ KAMPANİYA</span>
+        <h2>İndi al, <em>2 ay sonra ödə!</em></h2>
+        <p class="credit-lead">Məhsulu bu gün əldə et, ilk ödənişə tam 2 ay sonra başla. Kampaniya yalnız 3 və 6 aylıq daxili kredit alışlarına şamil olunur.</p>
         <div class="credit-points">
-          <span><b>0%</b><small>faiz</small></span>
-          <span><b>18</b><small>ay</small></span>
-          <span><b>ID</b><small>vəsiqə</small></span>
+          <span><b>2</b><small>ay sonra başla</small></span>
+          <span><b>3</b><small>aylıq müddət</small></span>
+          <span><b>6</b><small>aylıq müddət</small></span>
         </div>
-        <button class="credit-main-button credit-open">Aylıq məbləği hesabla <span>→</span></button>
-        <small class="credit-terms">Qeyd: demo sayt şəxsiyyət vəsiqəsi məlumatı toplamır. Kredit yalnız 18+ şəxslər üçün nəzərdə tutulur və təsdiq kredit tərəfdaşından asılıdır.</small>
+        <button class="credit-main-button credit-open">Kreditlə al <span>→</span></button>
+        <small class="credit-terms">Faizlər, komissiyalar və aylıq ödəniş Ferrum Kapital tərəfindən fərdi hesablanır.</small>
       </div>
       <div class="credit-card-art" aria-hidden="true">
         <div class="id-card">
           <span class="id-photo">ID</span>
           <div><i></i><i></i><i></i></div>
-          <b>ŞƏXSİYYƏT VƏSİQƏSİ İLƏ</b>
+          <b>FERRUM KAPİTAL DAXİLİ KREDİTİ</b>
         </div>
         <div class="credit-price-card">
-          <span>NÜMUNƏ</span>
-          <strong>900 ₼</strong>
-          <p><b>50 ₼</b> × 18 ay</p>
-          <small>Aylıq rahat ödəniş nümunəsi</small>
+          <span>KAMPANİYA</span>
+          <strong>2 ay</strong>
+          <p><b>sonra</b> ilk ödəniş</p>
+          <small>3 və ya 6 aylıq müddətlə</small>
         </div>
-        <span class="credit-orbit orbit-one">0%</span>
-        <span class="credit-orbit orbit-two">18 ay</span>
+        <span class="credit-orbit orbit-one">3 ay</span>
+        <span class="credit-orbit orbit-two">6 ay</span>
       </div>
     </section>
 
@@ -120,8 +183,8 @@
       <div class="section-heading">
         <div>
           <span class="eyebrow">HAZIR SATIŞ SETLƏRİ</span>
-          <h2>Hazır setlər — içində nə var, hamısı görünür.</h2>
-          <p class="catalog-lead">Hər setdə məhsulların şəkli, məqsədi və aylıq ödənişi ayrıca göstərilir. Müştəri istəsə səbətə əlavə edir, istəsə WhatsApp-la soruşur.</p>
+          <h2>Bir-birinə yaraşan məhsullar artıq bir setdədir.</h2>
+          <p class="catalog-lead">Hər setdə məhsul şəkilləri, nağd qiymət və daxili kredit seçimi aydın görünür. Özün seç, ya da məsləhət üçün yaz.</p>
         </div>
       </div>
       <div class="bundle-grid" id="bundleGrid"></div>
@@ -130,53 +193,78 @@
     <section class="quiz-section" id="quiz">
       <div class="quiz-copy">
         <span class="eyebrow">DƏRİ TESTİ</span>
-        <h2>3 suala cavab ver, şəkilli rutinini gör.</h2>
-        <p>Rutin nəticəsində seçilən məhsullar şəkilləri ilə göstərilir. Müştəri əvvəl baxır, sonra səbətə əlavə və ya WhatsApp-la soruşma seçimini edir.</p>
+        <h2>3 addımda dərinə uyğun rutini tap.</h2>
+        <p>Dəri tipini, istədiyin nəticəni və büdcəni seç. Test tamamlandıqda sənə uyğun rutin və alış variantları təqdim ediləcək.</p>
       </div>
       <form class="skin-quiz">
-        <label>
-          Dəri tipin
-          <select id="skinType">
-            <option>Qarışıq</option>
-            <option>Yağlı</option>
-            <option>Quru</option>
-            <option>Həssas</option>
-          </select>
-        </label>
-        <label>
-          Əsas məqsədin
-          <select id="skinGoal">
-            <option>Parlaq və canlı görünüş</option>
-            <option>Sızanaq və qızartı</option>
-            <option>Ləkə və ton bərabərliyi</option>
-            <option>Quruluq və bariyer bərpası</option>
-          </select>
-        </label>
-        <label>
-          Büdcə
-          <select id="skinBudget">
-            <option>150–250 ₼</option>
-            <option>250–500 ₼</option>
-            <option>500 ₼+</option>
-          </select>
-        </label>
-        <button type="submit">Mənə rutin seç</button>
+        <div class="quiz-progress"><span class="active">1</span><span>2</span><span>3</span></div>
+        <fieldset class="quiz-step active" data-step="1">
+          <legend>Dəri tipini seç</legend>
+          <div class="visual-options">
+            <button type="button" class="quiz-option active" data-field="skinType" data-value="Qarışıq"><img src="assets/products/42-glow-recipe-dew-drops.jpg" alt=""><span>Qarışıq</span></button>
+            <button type="button" class="quiz-option" data-field="skinType" data-value="Yağlı"><img src="assets/products/15-ordinary-niacinamide.jpg" alt=""><span>Yağlı</span></button>
+            <button type="button" class="quiz-option" data-field="skinType" data-value="Quru"><img src="assets/products/02-rhode-glazing-milk.jpg" alt=""><span>Quru</span></button>
+            <button type="button" class="quiz-option" data-field="skinType" data-value="Həssas"><img src="assets/products/34-lrp-cicaplast.jpg" alt=""><span>Həssas</span></button>
+          </div>
+        </fieldset>
+        <fieldset class="quiz-step" data-step="2">
+          <legend>Nəticə məqsədin</legend>
+          <div class="visual-options">
+            <button type="button" class="quiz-option active" data-field="skinGoal" data-value="Parlaq və canlı görünüş"><img src="assets/products/42-glow-recipe-dew-drops.jpg" alt=""><span>Glass skin</span></button>
+            <button type="button" class="quiz-option" data-field="skinGoal" data-value="Sızanaq və qızartı"><img src="assets/products/07-byoma-face-mist.jpg" alt=""><span>Qızartı SOS</span></button>
+            <button type="button" class="quiz-option" data-field="skinGoal" data-value="Ləkə və ton bərabərliyi"><img src="assets/products/16-ordinary-uv-serum.jpg" alt=""><span>Ton bərabərliyi</span></button>
+            <button type="button" class="quiz-option" data-field="skinGoal" data-value="Quruluq və bariyer bərpası"><img src="assets/products/08-cosrx-snail-essence.jpg" alt=""><span>Bariyer bərpası</span></button>
+          </div>
+        </fieldset>
+        <fieldset class="quiz-step" data-step="3">
+          <legend>Büdcə aralığı</legend>
+          <div class="visual-options budget-options">
+            <button type="button" class="quiz-option active" data-field="skinBudget" data-value="150–250 ₼"><span>150–250 ₼</span><small>Mini rutin</small></button>
+            <button type="button" class="quiz-option" data-field="skinBudget" data-value="250–500 ₼"><span>250–500 ₼</span><small>Tam rutin</small></button>
+            <button type="button" class="quiz-option" data-field="skinBudget" data-value="500 ₼+"><span>500 ₼+</span><small>Premium set</small></button>
+          </div>
+        </fieldset>
+        <div class="quiz-nav">
+          <button type="button" class="quiz-prev">Geri</button>
+          <button type="button" class="quiz-next">Növbəti</button>
+          <button type="submit" class="quiz-submit">Seti göstər</button>
+        </div>
       </form>
       <div class="quiz-result" hidden></div>
     </section>
 
+    <section class="bundle-builder" id="build-set">
+      <div class="builder-copy">
+        <span class="eyebrow">ÖZ SETİNİ ÖZÜN YARAT</span>
+        <h2>Üç favoriti birləşdir, set qiyməti açılsın.</h2>
+        <p>3 məhsul seç və şəxsi setini tamamla. Set hazır olduqda 15% endirim və kosmetika çantası hədiyyən avtomatik aktivləşəcək.</p>
+      </div>
+      <div class="builder-panel">
+        <div class="builder-products" id="builderProducts"></div>
+        <aside class="builder-summary">
+          <small>SEÇİLMİŞ SET</small>
+          <div class="builder-slots" id="builderSlots"></div>
+          <div class="builder-total">
+            <span>Set qiyməti</span>
+            <strong id="builderTotal">0 ₼</strong>
+            <em id="builderSaving">3 məhsul seç, 15% endirim açılsın</em>
+          </div>
+          <button id="builderAdd" type="button" disabled>Seti indi al</button>
+        </aside>
+      </div>
+    </section>
+
     <section class="visual-set-section">
       <div class="visual-copy">
-        <span class="eyebrow">3D BEAUTY SEÇİMLƏRİ</span>
-        <h2>Hər ehtiyac üçün ayrıca set: saç, makiyaj çantası, date night, mini spa.</h2>
-        <p>Bu hissə mağazanın “kombin satışı” gücünü göstərir. Tək məhsul yox, lifestyle və nəticə satırıq.</p>
+        <span class="eyebrow">MOOD-A GÖRƏ SEÇİM</span>
+        <h2>Saç parıltısı, date night, mini spa — rutinini günün ovqatına görə qur.</h2>
+        <p>Günə, tədbirə və əhvalına uyğun hazırlanmış rutinlərdən sənə yaraşanı seç.</p>
       </div>
-      <div class="visual-orbit" aria-hidden="true">
-        <span class="orb orb-a"></span>
-        <span class="orb orb-b"></span>
-        <span class="orb orb-c"></span>
-        <span class="cube cube-a"></span>
-        <span class="tube tube-a"></span>
+      <div class="visual-orbit" aria-label="Mood-a görə seçilmiş məhsullar">
+        <img class="mood-photo mood-a" src="assets/products/22-kayali-vanilla-28.jpg" alt="Date night ətir seçimi">
+        <img class="mood-photo mood-b" src="assets/products/38-hourglass-ambient-palette.jpg" alt="Makiyaj paleti">
+        <img class="mood-photo mood-c" src="assets/products/44-gisou-hair-oil.jpg" alt="Saç parıltısı yağı">
+        <span class="mood-caption">Date night glow · soft scent · glossy hair</span>
       </div>
       <div class="bundle-grid compact" id="lifestyleBundleGrid"></div>
     </section>
@@ -185,8 +273,8 @@
       <div class="section-heading">
         <div>
         <span class="eyebrow">VİRAL KATALOQ</span>
-          <h2>Bütün məhsullar</h2>
-        <p class="catalog-lead">Demo kataloqda viral skincare, makiyaj, ətir, dodaq və saç baxımı məhsulları var. Qiymətlər demo təqdimat üçündür; real mağaza qiymətləri admin paneldən dəyişilə bilər.</p>
+          <h2>Rəfə baxırmış kimi seç.</h2>
+        <p class="catalog-lead">Skincare, makiyaj, ətir, dodaq və saç baxımı məhsullarını marka, məqsəd və qiymətə görə rahat süz.</p>
         </div>
         <button class="view-all">Hamısını göstər</button>
       </div>
@@ -212,72 +300,75 @@
     </section>
 
     <section class="consultation">
-      <div class="consultation-art"><span>KB</span></div>
+      <div class="consultation-art"><span>B</span></div>
       <div class="consultation-copy">
         <span class="eyebrow light">PULSUZ KONSULTASİYA</span>
-        <h2>Müştəri qərarsızdırsa, əvvəl rutinini görür, sonra yazır.</h2>
-        <p>Dəri tipi, büdcə və seçim istəyi mesajda hazır gedə bilər — amma WhatsApp yalnız müştərinin seçimi kimi qalır.</p>
-        <a class="light-button whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">Məsləhət üçün yaz <span>→</span></a>
+        <h2>Seçimdə kömək lazımdır?</h2>
+        <p>Gözəllik məsləhətçimizə dəri tipini və istədiyin nəticəni yaz. Sənə uyğun məhsul və rutin seçimini birlikdə dəqiqləşdirək.</p>
+        <a class="light-button whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">Məsləhətçiyə yaz <span>→</span></a>
       </div>
       <div class="consultation-note">
         <span>“</span>
-        <p>Bu format mağazaya “sadəcə məhsul siyahısı” yox, seçim hissi və premium xidmət təəssüratı verir.</p>
+        <p>“Məsləhətdən sonra dərimə uyğun məhsulları daha rahat seçdim.”</p>
       </div>
     </section>
 
     <section class="advantages">
       <div class="section-heading centered">
-        <h2>Satış üçün qurulmuş axın</h2>
+        <h2>Seç, sifariş et, rahatlıqla əldə et.</h2>
       </div>
       <div class="steps">
-        <article><b>01</b><div class="step-icon">♡</div><h3>Məhsulu kəşf edir</h3><p>Viral məhsullar, reytinq və böyük şəkillər müştərini saxlayır.</p></article>
-        <article><b>02</b><div class="step-icon">0%</div><h3>Krediti görür</h3><p>Hər məhsulda və səbətdə aylıq ödəniş göstərilir.</p></article>
-        <article><b>03</b><div class="step-icon">↗</div><h3>WhatsApp-a keçir</h3><p>Sifariş və ya konsultasiya mesajı hazır formada açılır.</p></article>
+        <article><b>01</b><div class="step-icon"><svg viewBox="0 0 24 24"><path d="M6 12.5 11 17l7-10"/></svg></div><h3>Məhsulunu seç</h3><p>Şəkillərə, qiymətə və məhsul məlumatlarına baxaraq seçimini et.</p></article>
+        <article><b>02</b><div class="step-icon"><svg viewBox="0 0 24 24"><path d="M7 7h10v10H7z"/><path d="M9.5 12h5"/></svg></div><h3>Ödənişi müəyyən et</h3><p>Nağd sifariş ver və ya 3–6 aylıq daxili kredit variantını seç.</p></article>
+        <article><b>03</b><div class="step-icon"><svg viewBox="0 0 24 24"><path d="M5 19 19 5"/><path d="M9 5h10v10"/></svg></div><h3>Çatdırılmanı gözlə</h3><p>Sifarişdən sonra kuryer əlaqə saxlayacaq və məhsul ünvanına çatdırılacaq.</p></article>
       </div>
     </section>
 
     <section class="location" id="location">
-      <div>
-        <span class="eyebrow">FİZİKİ MAĞAZA + ONLINE SATIŞ</span>
-        <h2>Instagram mağazası üçün etibar yaradan real məkan hissi.</h2>
-        <p>Ünvan, iş saatı, çatdırılma və sosial sübut blokları əlavə olunanda müştəri “bu real mağazadır” deyə daha rahat sifariş edir.</p>
-        <div class="location-meta">
-          <span><small>ÜNVAN</small><strong>Bakı şəhəri — real ünvan əlavə ediləcək</strong></span>
-          <span><small>ÇATDIRILMA</small><strong>Bakı daxili və bölgələrə</strong></span>
-        </div>
+      <div class="branches-copy">
+        <span class="eyebrow">ƏLAQƏ VƏ XİDMƏT</span>
+        <h2>Sifariş üçün bizə yaz.</h2>
+        <p>Məhsul seçimi, sifariş və çatdırılma ilə bağlı hər gün <strong>10:00 – 21:00</strong> saatlarında əlaqə saxlaya bilərsən.</p>
       </div>
-      <div class="map-placeholder">
-        <span class="map-pin">KB</span>
-        <p><strong>Beauty Shop Platform</strong><small>Mağaza xəritəsi demo yeridir</small></p>
+      <div class="branch-grid">
+        <article><span>01</span><h3>WhatsApp sifariş</h3><p>Məhsul seçimi və sifariş üçün bizə birbaşa WhatsApp-da yaz.</p><a href="https://wa.me/994702250125" target="_blank" rel="noopener">+994 70 225 01 25</a><small>Hər gün: 10:00 – 21:00</small></article>
+        <article><span>02</span><h3>Telefonla əlaqə</h3><p>Məhsullar, ödəniş və sifariş statusu haqqında məlumat al.</p><a href="tel:+994702250125">+994 70 225 01 25</a><small>Hər gün: 10:00 – 21:00</small></article>
+        <article><span>03</span><h3>Bakı üzrə çatdırılma</h3><p>Sifarişlər ünvan və uyğun vaxt dəqiqləşdirildikdən sonra çatdırılır.</p><a href="https://wa.me/994702250125" target="_blank" rel="noopener">Sifariş et</a><small>Şərtlər sifariş zamanı dəqiqləşdirilir</small></article>
+        <article><span>04</span><h3>Regionlara göndəriş</h3><p>Regionlara çatdırılma imkanını və müddətini əvvəlcədən öyrən.</p><a href="https://wa.me/994702250125" target="_blank" rel="noopener">Məlumat al</a><small>WhatsApp konsultasiya</small></article>
       </div>
     </section>
   </main>
 
   <footer>
     <a class="brand footer-brand" href="#top">
-      <span class="brand-mark">KB</span>
-      <span><strong>Beauty Shop Platform</strong><small>BEAUTY STORE</small></span>
+      <span class="brand-mark">B</span><span><strong>BEAUTY SHOP</strong><small>PLATFORM</small></span>
     </a>
-    <p>Premium kosmetika satış sistemi — portfolio demosu</p>
-    <div>
+    <p>Hər gün: 10:00 – 21:00</p>
+    <div class="footer-links">
       <a href="#credit">Kredit</a>
       <a href="#sets">Setlər</a>
       <a href="#quiz">Dəri testi</a>
       <a href="#shop">Kataloq</a>
-      <a href="tel:+994702250125">+994 70 225 01 25</a>
-      <a href="https://wa.me/994702250125" target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
-    <small>Demo məqsədlidir. Real məhsul mövcudluğu, qiymətlər, kredit təsdiqi və çatdırılma şərtləri mağaza tərəfindən təsdiqlənməlidir.</small>
+    <div class="footer-socials" aria-label="Beauty Shop Platform əlaqə vasitələri">
+      <a href="tel:+994702250125"><b>Telefon</b><span>+994 70 225 01 25</span></a>
+      <a href="https://wa.me/994702250125" target="_blank" rel="noopener noreferrer"><b>WhatsApp</b><span>+994 70 225 01 25</span></a>
+    </div>
+    <div class="footer-branches"><span>Onlayn sifariş</span><span>WhatsApp konsultasiya</span><span>Bakı üzrə çatdırılma</span><span>Regionlara göndəriş</span></div>
+    <small>Məhsul mövcudluğu və kredit şərtləri sifariş zamanı dəqiqləşdirilir. Faiz və aylıq ödəniş fərdi hesablanır.</small>
   </footer>
 
   <nav class="mobile-nav" aria-label="Mobil menyu">
-    <a class="active" href="#top"><span>⌂</span>Ana səhifə</a>
-    <a href="#sets"><span>✦</span>Setlər</a>
-    <a href="#shop"><span>□</span>Məhsullar</a>
-    <button class="mobile-cart-trigger"><span>◌</span>Səbət <b class="cart-count">0</b></button>
+    <a class="active" href="#top"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/></svg>Ana səhifə</a>
+    <a href="#sets"><svg viewBox="0 0 24 24"><path d="M12 3.5 14.4 9l5.8 1.1-4.3 4.1.8 5.8-4.7-2.8L7.3 20l.8-5.8-4.3-4.1L9.6 9z"/></svg>Setlər</a>
+    <a href="#shop"><svg viewBox="0 0 24 24"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Məhsullar</a>
+    <button class="mobile-cart-trigger"><svg viewBox="0 0 24 24"><path d="M6 7h15l-2 9H8L6 3H3"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>Səbət <b class="cart-count">0</b></button>
   </nav>
 
-  <button class="floating-credit credit-open"><b>ay</b><span>Aylıq ödənişi<br><small>hesabla</small></span></button>
+  <a class="floating-whatsapp" href="https://wa.me/994702250125?text=Salam%2C%20Beauty%20Shop%20Platform!%20M%C9%99hsullar%20haqq%C4%B1nda%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener" aria-label="Beauty Shop Platform WhatsApp — +994 70 225 01 25">
+    <span class="whatsapp-cube"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4a11 11 0 0 0-9.5 16.5L5 27l6.7-1.4A11 11 0 1 0 16 4Z"/><path d="M12 10.5c.4-.2.8-.2 1 .4l1 2.3c.1.4 0 .6-.3.9l-.8.8c1 2.1 2.6 3.7 4.8 4.7l.9-1c.3-.3.6-.4 1-.2l2.2 1c.5.2.6.6.5 1.1-.3 1.5-1.7 2.5-3.2 2.5-4.8 0-10.3-5.2-10.3-10 0-1.2 1.1-2.2 2.2-2.5Z"/></svg></span>
+    <span><b>WhatsApp</b><small>+994 70 225 01 25</small></span>
+  </a>
 
   <div class="overlay" hidden></div>
 
@@ -285,55 +376,85 @@
     <div class="drawer-head">
       <div>
         <h2>Səbət</h2>
-        <p class="cart-empty-hint">Kredit məbləği səbətə görə avtomatik hesablanır.</p>
+        <p class="cart-empty-hint">3 və 6 aylıq daxili kredit mövcuddur.</p>
       </div>
       <button class="close-cart" aria-label="Səbəti bağla">×</button>
     </div>
     <div class="cart-empty">
       <span>♡</span>
       <h3>Səbətin boşdur</h3>
-      <p>Məhsul əlavə et və 18 ay kredit imkanını gör.</p>
+      <p>Məhsul əlavə et və daxili kredit üçün müraciət et.</p>
     </div>
     <div class="cart-items"></div>
     <div class="cart-summary" hidden>
       <div><span>Cəmi</span><strong class="cart-total">0 ₼</strong></div>
       <div class="cart-credit-box">
-        <span><b>0%</b> kredit imkanı</span>
-        <strong class="cart-monthly">—</strong>
-        <small class="cart-credit-note">Səbət 50 ₼ olduqda kredit aktivdir</small>
+        <span><b>FERRUM</b> daxili kredit</span>
+        <strong class="cart-monthly">İlk ödəniş 2 ay sonra</strong>
+        <small class="cart-credit-note">3 və ya 6 aylıq müddətlə</small>
       </div>
-      <small>50–5000 ₼ arası alışlarda 18 ay faizsiz kredit imkanı göstərilir.</small>
-      <button class="checkout-button">WhatsApp-la sifariş et</button>
-      <button class="credit-checkout credit-open">Kredit kalkulyatorunu aç</button>
+      <small>Faiz, komissiya və aylıq ödəniş müraciətdən sonra fərdi hesablanır.</small>
+      <button class="checkout-button">Sifarişi rəsmiləşdir</button>
+      <button class="credit-checkout credit-open">Kreditlə al</button>
     </div>
   </aside>
+
+  <section class="checkout-modal" aria-hidden="true">
+    <div class="checkout-card">
+      <button class="close-checkout" aria-label="Sifariş pəncərəsini bağla">×</button>
+      <span class="credit-modal-kicker">SÜRƏTLİ VƏ RAHAT SİFARİŞ</span>
+      <h2>Sifarişi tamamla</h2>
+      <p>Məlumatlarınızı daxil edin. Sifarişiniz dərhal qeydə alınacaq və satıcıya bildiriş göndəriləcək.</p>
+      <form class="order-form">
+        <p class="order-status" role="status" aria-live="polite"></p>
+        <div class="form-grid">
+          <label>Ad və soyad<input name="name" type="text" autocomplete="name" placeholder="Ad və soyadınız" required></label>
+          <label>Əlaqə nömrəsi<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="050 000 00 00" required></label>
+        </div>
+        <label>Çatdırılma ünvanı<textarea name="address" autocomplete="street-address" placeholder="Rayon, küçə, bina, mənzil və mərtəbə" required></textarea></label>
+        <label>Sifariş qeydi <span class="optional">(istəyə bağlı)</span><textarea name="note" placeholder="Məsələn: qapıya çatanda zəng edin"></textarea></label>
+        <fieldset class="payment-options delivery-options">
+          <legend>Çatdırılma sürəti</legend>
+          <label><input type="radio" name="delivery" value="standard" checked><span><b>Gün ərzində çatdırılma</b><small>Kuryer gün ərzində sizinlə əlaqə saxlayacaq</small></span></label>
+          <label><input type="radio" name="delivery" value="urgent"><span><b>Təcili çatdırılma — +10 ₼</b><small>Sifarişiniz prioritet hazırlanacaq</small></span></label>
+        </fieldset>
+        <fieldset class="payment-options">
+          <legend>Ödəniş üsulu</legend>
+          <label><input type="radio" name="payment" value="cash" checked><span><b>Çatdırılma zamanı</b><small>Nağd və ya kuryerin POS-terminalı ilə</small></span></label>
+          <label><input type="radio" name="payment" value="card"><span><b>Onlayn kartla ödə</b><small>Təhlükəsiz bank səhifəsində</small></span></label>
+        </fieldset>
+        <label class="consent"><input type="checkbox" required><span>Sifariş üçün məlumatlarımın emalına razıyam.</span></label>
+        <div class="checkout-total"><span>Yekun məbləğ</span><strong class="checkout-total-value">0 ₼</strong></div>
+        <button class="place-order" type="submit">Sifarişi göndər</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="whatsapp-confirm" aria-hidden="true">
+    <div class="whatsapp-confirm-card">
+      <button class="close-whatsapp-confirm" aria-label="Pəncərəni bağla">×</button>
+      <span class="whatsapp-confirm-icon">WA</span>
+      <h2>WhatsApp-a keçilsin?</h2>
+      <p>Məsləhət və ya kredit müraciəti üçün WhatsApp tətbiqi açılacaq.</p>
+      <div><button class="cancel-whatsapp" type="button">Saytda qal</button><button class="confirm-whatsapp" type="button">WhatsApp-a keç</button></div>
+    </div>
+  </section>
 
   <section class="credit-modal" aria-hidden="true">
     <div class="credit-modal-card">
       <button class="close-credit" aria-label="Kredit pəncərəsini bağla">×</button>
-      <h2>Kredit kalkulyatoru</h2>
-      <p>50–5000 ₼ arası məbləği seç və aylıq ödənişi gör.</p>
-      <label for="creditAmount">Alış məbləği</label>
-      <div class="amount-input">
-        <input id="creditAmount" type="number" min="50" max="5000" value="900">
-        <span>₼</span>
-      </div>
-      <input id="creditRange" type="range" min="50" max="5000" value="900" step="10">
-      <div class="range-labels"><span>50 ₼</span><span>5000 ₼</span></div>
-      <label>Müddət</label>
-      <div class="month-options">
-        <button type="button" data-month="3">3 ay</button>
-        <button type="button" data-month="6">6 ay</button>
-        <button type="button" data-month="12">12 ay</button>
-        <button type="button" class="active" data-month="18">18 ay</button>
-      </div>
-      <div class="monthly-result">
-        <span>Aylıq ödəniş</span>
-        <strong id="monthlyPayment">50.00 ₼</strong>
-        <small>0% faizli demo hesablamadır</small>
-      </div>
-      <button class="credit-apply">WhatsApp-la kredit müraciəti et</button>
-      <small class="modal-terms">Kredit 18+ şəxslər üçün nəzərdə tutulur. Final təsdiq və rəsmiləşmə kredit tərəfdaşından asılıdır.</small>
+      <span class="credit-modal-kicker">İNDİ AL, 2 AY SONRA ÖDƏ!</span>
+      <h2>Daxili kreditlə al</h2>
+      <p>Bu məhsulu Ferrum Kapital daxili krediti ilə 3 və ya 6 aylıq müddətə əldə edə bilərsiniz. Kampaniya çərçivəsində ödənişə 2 ay sonra başlayacaqsınız! Faizlər və aylıq ödəniş fərdi olaraq hesablanır.</p>
+      <form class="callback-form">
+        <label for="callbackName">Adınız</label>
+        <input id="callbackName" name="name" type="text" autocomplete="name" placeholder="Ad və soyad" required>
+        <label for="callbackPhone">Telefon nömrəniz</label>
+        <input id="callbackPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="050 000 00 00" required>
+        <button class="credit-apply" type="submit">Kredit üçün müraciət et</button>
+        <p class="callback-status" role="status" aria-live="polite"></p>
+      </form>
+      <small class="modal-terms">Müraciət göndərməklə əlaqə saxlanılmasına razılıq verirsiniz. Kampaniya 14 iyul 2026 tarixinədək keçərlidir.</small>
     </div>
   </section>
 
@@ -351,16 +472,15 @@
           <strong class="modal-price"></strong>
           <span class="modal-installment"></span>
         </div>
-        <button class="modal-add">Səbətə əlavə et</button>
-        <button class="modal-buy-now">İndi WhatsApp-la al</button>
-        <small>Qiymət və mövcudluq demo üçündür. Real mağaza məlumatları admin paneldən yenilənə bilər.</small>
+        <div class="modal-product-actions"><button class="modal-add">İndi al</button><button class="modal-credit">Daxili Kreditlə Al</button></div>
+        <small>Qiymət və mövcudluq sifariş zamanı təsdiqlənir.</small>
       </div>
     </div>
   </section>
 
   <div class="toast">Məhsul səbətə əlavə edildi</div>
 
-  <script src="product-images.js"></script>
-  <script src="app.js"></script>
+  <script src="product-images.js?v=beauty5"></script>
+  <script src="app.js?v=beauty13"></script>
 </body>
 </html>

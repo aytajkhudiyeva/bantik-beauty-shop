@@ -1,0 +1,22 @@
+# Beauty Shop Platform
+
+Beauty Shop Platform is an Azerbaijani cosmetics shopping portfolio website.
+
+## Main features
+
+- Cosmetics catalogue with skincare, makeup, lip, perfume, and hair-care products
+- Direct online ordering with customer name, phone number, and delivery address
+- Standard and urgent delivery options
+- Cash-on-delivery and online-card payment choices
+- Ferrum Kapital internal credit requests for 3 or 6 months
+- “Buy now, start paying after 2 months” campaign
+- Curated product sets and a skin-routine quiz
+- Direct contact and delivery information
+
+## Contact
+
+- Phone and WhatsApp: +994 70 225 01 25
+
+## Website
+
+https://beauty-shop-platform-production.up.railway.app/

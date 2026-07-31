@@ -1,11 +1,11 @@
 {
   "name": "Beauty Shop Platform",
-  "short_name": "Kosmetik",
+  "short_name": "Beauty Shop",
   "description": "Kosmetika və dəriyə qulluq məhsulları",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fffaf7",
-  "theme_color": "#6f263d",
+  "background_color": "#fffafd",
+  "theme_color": "#d8145a",
   "icons": [
     {
       "src": "assets/icon.svg",
